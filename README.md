@@ -1,4 +1,4 @@
-# Apex Retail POS System
+# Retail Point Of Sale System
 Full-stack retail POS and shop management system built with React, Vite, Express, and MongoDB.
 ## Features
 - POS billing, discounts, tax, and payments
