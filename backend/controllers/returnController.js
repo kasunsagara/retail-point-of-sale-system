@@ -17,7 +17,7 @@ const processReturn = async (req, res) => {
   const { saleId, items, reason } = req.body;
 
   let session = null;
-  let useTransaction = true;
+  let useTransaction = false; // Disabled for local standalone MongoDB
 
   try {
     session = await mongoose.startSession();

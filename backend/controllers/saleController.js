@@ -29,7 +29,7 @@ const createSale = async (req, res) => {
   }
 
   let session = null;
-  let useTransaction = true;
+  let useTransaction = false; // Disabled for local standalone MongoDB
 
   try {
     session = await mongoose.startSession();
@@ -229,7 +229,7 @@ const getSaleById = async (req, res) => {
 // @access  Private/Admin
 const cancelSale = async (req, res) => {
   let session = null;
-  let useTransaction = true;
+  let useTransaction = false; // Disabled for local standalone MongoDB
 
   try {
     session = await mongoose.startSession();

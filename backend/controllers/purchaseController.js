@@ -31,7 +31,7 @@ const createPurchase = async (req, res) => {
   const { supplier, status, items, notes } = req.body;
 
   let session = null;
-  let useTransaction = true;
+  let useTransaction = false; // Disabled for local standalone MongoDB
 
   try {
     session = await mongoose.startSession();
